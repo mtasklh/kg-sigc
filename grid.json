@@ -1,0 +1,24 @@
+{
+  "base": {
+    "global_weight": 0.50, "power": 0.50, "tf": 0.5, "idf": 0.35, "tau": 0.20,
+    "uucc": 0.20, "residual": 0.12, "temperature": 0.085, "lambda1": 1.0, "lambda2": 0.2,
+    "kl": 0.01, "visual_lr": 0.000025, "graph_lr": 0.00025, "vae_lr": 0.001
+  },
+  "candidates": [
+    {"name":"balanced"},
+    {"name":"local", "global_weight":0.20, "tau":0.12, "residual":0.06, "tf":0.65},
+    {"name":"global", "global_weight":0.80,"power":1.0, "tau":0.30, "tf":0.30, "idf":0.65},
+    {"name":"set", "tf":0.0, "idf":1.0, "tau":0.25,"residual":0.22},
+    {"name":"sharper", "tf":0.80, "tau":0.09,"temperature":0.06, "visual_lr":0.00001, "uucc":0.10},
+    {"name":"smoother", "global_weight":0.35,"power":0.75,"tf":0.40,"idf":0.20,"tau":0.42,"residual":0.20},
+    {"name":"more_local","global_weight":0.10,"tf":0.40,"tau":0.25,"power":1.0,"visual_lr":0.00004},
+    {"name":"more_global","global_weight":0.90,"tf":0.6,"idf":0.10,"tau":0.15,"temperature":0.12},
+    {"name":"slow","tf":0.5,"visual_lr":0.000005,"graph_lr":0.00008,"tau":0.16,"residual":0.08},
+    {"name":"structure","tf":0.25,"idf":0.90,"residual":0.30,"uucc":0.50,"temperature":0.10},
+    {"name":"strong_graph","tf":0.60,"idf":0.25,"graph_lr":0.0006,"tau":0.20,"residual":0.15},
+    {"name":"weak_residual","global_weight":0.60,"tf":0.90,"tau":0.18,"residual":0.035,"uucc":0.05}
+  ],
+  "bias": [-0.15,-0.10,-0.05,0,0.025,0.05,0.075,0.10,0.125,0.15,0.175,0.20,0.225,0.25,0.275,0.30,0.35,0.40,0.45,0.50],
+  "gamma": [0,0.025,0.05,0.10,0.15,0.25,0.40,0.60,0.85],
+  "geo": [0.0,0.50,0.80,1.0]
+}

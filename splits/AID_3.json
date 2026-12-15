@@ -1,0 +1,40 @@
+{
+  "dataset": "AID",
+  "split": 3,
+  "source": "Generated, NOT original. Table 2 counts only. Nested extension of Fig. 6.",
+  "seed": 42,
+  "seen": [
+    "Airport",
+    "BaseballField",
+    "Beach",
+    "Bridge",
+    "Church",
+    "Farmland",
+    "Industrial",
+    "MediumResidential",
+    "Park",
+    "Playground",
+    "River",
+    "SparseResidential",
+    "Square",
+    "Stadium",
+    "Viaduct"
+  ],
+  "unseen": [
+    "DenseResidential",
+    "Forest",
+    "Desert",
+    "Pond",
+    "Mountain",
+    "School",
+    "Meadow",
+    "Parking",
+    "Commercial",
+    "Center",
+    "RailwayStation",
+    "BareLand",
+    "Resort",
+    "Port",
+    "StorageTanks"
+  ]
+}

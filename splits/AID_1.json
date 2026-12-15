@@ -1,0 +1,39 @@
+{
+  "dataset": "AID",
+  "split": 1,
+  "source": "KG-SIGC Fig. 6, p. 30",
+  "seen": [
+    "Airport",
+    "BareLand",
+    "BaseballField",
+    "Beach",
+    "Bridge",
+    "Center",
+    "Church",
+    "Commercial",
+    "Farmland",
+    "Industrial",
+    "Meadow",
+    "MediumResidential",
+    "Park",
+    "Parking",
+    "Playground",
+    "Port",
+    "RailwayStation",
+    "Resort",
+    "River",
+    "School",
+    "SparseResidential",
+    "Square",
+    "Stadium",
+    "StorageTanks",
+    "Viaduct"
+  ],
+  "unseen": [
+    "DenseResidential",
+    "Forest",
+    "Desert",
+    "Pond",
+    "Mountain"
+  ]
+}

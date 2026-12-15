@@ -1,0 +1,18 @@
+{
+  "dataset": "AID",
+  "archive": "AID_triple_excel.zip",
+  "sha256": "aaf60f4e28e848cb8da160ef86547de3710998095e4938686db30096ec74ee0d",
+  "n_classes": 30,
+  "n_valid_rows": 1363214,
+  "n_unique_typed": 1156,
+  "n_per_workbook_unique": 2804,
+  "relation_counts": {
+    "around": 609296,
+    "beincluded": 3249,
+    "far_wary": 529722,
+    "incluede": 64043,
+    "nearby": 71456,
+    "on": 85448
+  },
+  "counts_sha256": "88fa22e09e37283a619c48b9aeaee04e26fafa736092c8b804b16b7b29a8bed0"
+}

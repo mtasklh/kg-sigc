@@ -1,0 +1,17 @@
+{
+  "epochs": 500,
+  "seed": 42,
+  "margin": 1.0,
+  "C": 0.25,
+  "epsilon": 0.0001,
+  "optimizer": "Adam",
+  "lr": 0.0001,
+  "batch_size": 64,
+  "dimension": 300,
+  "unique_facts": 291,
+  "input_sha256": "1d33dcc5a5e688b8a6458b287ddb9c691d955c74e2f47442f154d4a505118253",
+  "torch_version": "2.15.0+cpu",
+  "duplicate_aggregations": [],
+  "first_epoch_hinge": 0.9456298670817896,
+  "last_epoch_hinge": 0.06091401994842844
+}

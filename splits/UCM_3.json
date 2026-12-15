@@ -1,0 +1,31 @@
+{
+  "dataset": "UCM",
+  "split": 3,
+  "source": "Generated, NOT original. Table 2 counts only. Nested extension of Fig. 6.",
+  "seed": 42,
+  "seen": [
+    "agricultural",
+    "baseballdiamond",
+    "beach",
+    "buildings",
+    "chaparral",
+    "denseresidential",
+    "forest",
+    "harbor",
+    "river",
+    "tenniscourt"
+  ],
+  "unseen": [
+    "freeway",
+    "golfcourse",
+    "intersection",
+    "mediumresidential",
+    "storagetanks",
+    "airplane",
+    "sparseresidential",
+    "mobilehomepark",
+    "overpass",
+    "runway",
+    "parkinglot"
+  ]
+}

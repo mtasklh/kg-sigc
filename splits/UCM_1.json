@@ -1,0 +1,30 @@
+{
+  "dataset": "UCM",
+  "split": 1,
+  "source": "KG-SIGC Fig. 6, p. 30",
+  "seen": [
+    "agricultural",
+    "airplane",
+    "baseballdiamond",
+    "beach",
+    "buildings",
+    "chaparral",
+    "denseresidential",
+    "forest",
+    "harbor",
+    "mobilehomepark",
+    "overpass",
+    "parkinglot",
+    "river",
+    "runway",
+    "sparseresidential",
+    "tenniscourt"
+  ],
+  "unseen": [
+    "freeway",
+    "golfcourse",
+    "intersection",
+    "mediumresidential",
+    "storagetanks"
+  ]
+}

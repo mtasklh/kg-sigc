@@ -1,0 +1,18 @@
+{
+  "dataset": "NWPU",
+  "archive": "NWPU_triple_excel.zip",
+  "sha256": "b4a8df7ece3ca7bf76b340664ee4e4b3ab2f78b040f90b36e1b897bc0fb1cd18",
+  "n_classes": 45,
+  "n_valid_rows": 556229,
+  "n_unique_typed": 1042,
+  "n_per_workbook_unique": 1794,
+  "relation_counts": {
+    "around": 372742,
+    "beincluded": 4774,
+    "far_wary": 9853,
+    "incluede": 91552,
+    "nearby": 32374,
+    "on": 44934
+  },
+  "counts_sha256": "abd455c7bebc26cee4d7ad2ec4b9c826a1a8522841a3aec7bb654d3ef6adf878"
+}

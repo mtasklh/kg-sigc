@@ -1,0 +1,31 @@
+{
+  "epochs": 500,
+  "seed": 42,
+  "margin": 1.0,
+  "C": 0.25,
+  "epsilon": 0.0001,
+  "optimizer": "Adam",
+  "lr": 0.0001,
+  "batch_size": 64,
+  "dimension": 300,
+  "unique_facts": 1156,
+  "input_sha256": "88fa22e09e37283a619c48b9aeaee04e26fafa736092c8b804b16b7b29a8bed0",
+  "torch_version": "2.15.0+cpu",
+  "duplicate_aggregations": [
+    [
+      "BaseballField",
+      "Bridge",
+      "Center",
+      "Industrial",
+      "School"
+    ],
+    [
+      "Resort",
+      "Square",
+      "Stadium",
+      "Viaduct"
+    ]
+  ],
+  "first_epoch_hinge": 0.9417551991023819,
+  "last_epoch_hinge": 0.028516350011099582
+}
