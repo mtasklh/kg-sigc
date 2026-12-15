@@ -47,8 +47,7 @@ MODE = "train"
 ## 4　Further Hyperparameter Tuning
 
 
-The base configuration in grid.json serves as the starting point, while each configuration in candidates overrides the corresponding parameters. Adjustable hyperparameters include global_weight, power, tf, idf, tau, residual, uucc, temperature, visual_lr, graph_lr, vae_lr, and kl.
-
+The base configuration in grid.json serves as the starting point, while each configuration in candidates overrides the corresponding parameters. 
 New images do not require labels. Predictions can be generated using your trained model weights while preserving the original directory structure. The outputs are calibrated classification scores rather than probabilities.
 
 
